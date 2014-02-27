@@ -15,7 +15,31 @@
 4. Ensure that your target emulator or device is connected using `adb devices`
 5.  Download the latest WebDriver for Chrome from [here](http://chromedriver.storage.googleapis.com/index.html) for your operating system.
 6. Start the Chrome driver. It usually starts on 9515
-7. Set the `selenium` option for the command line or the node module to `http://localhost:9515`. If you specified a `--url-base` when starting the Chrome driver, ensure that it is included in the selenium tab. 
+7. Set the `selenium` option for the the node module to `http://localhost:9515`. If you specified a `--url-base` when starting the Chrome driver, ensure that it is included in the selenium tab. Here is a sample of how to use it in your node program.
+
+```
+var browserPerf = require('../../');
+
+browserPerf(undefined, function(err, res) {
+	if (err) {
+		console.log(err);
+	} else {
+		console.log(res);
+	}
+}, {
+	selenium: 'http://localhost:9515', //chrome driver port
+	browsers: [{
+		browserName: 'android',
+		chromeOptions: {
+			androidActivity: 'io.cordova.hellocordova.HelloCordova', // name of your activity
+			androidPackage: 'io.cordova.hellocordova' // name of the package
+		},
+		loggingPrefs: {
+			performance: 'ALL'
+		}
+	}]
+});
+```
 
 ## Saucelabs or Browserstack
 1. Set the `selenium` option for the command line or your node module to `ondemand.saucelabs.com` or `hub.browserstack.com`.
