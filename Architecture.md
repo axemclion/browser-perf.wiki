@@ -1,5 +1,5 @@
 ## How it works
-Browser perf is used to collect performance metrics for specific scenarios. It measures the [metrics](https://github.com/axemclion/browser-perf/wiki/Architecture#wiki-metrics) that are obtained from various [probes](https://github.com/axemclion/browser-perf/wiki/Architecture#wiki-probes) activated on a page when [actions](https://github.com/axemclion/browser-perf/wiki/Architecture#wiki-actions) are performed on the page. 
+Browser perf is used to collect performance metrics from web pages or hybrid (cordova like) applications for specific scenarios. It measures the [metrics](https://github.com/axemclion/browser-perf/wiki/Architecture#wiki-metrics) that are obtained from various [probes](https://github.com/axemclion/browser-perf/wiki/Architecture#wiki-probes) activated on a page when [actions](https://github.com/axemclion/browser-perf/wiki/Architecture#wiki-actions) are performed on the page. 
 
 ## Main Concepts
 
