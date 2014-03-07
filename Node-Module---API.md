@@ -37,7 +37,7 @@ The address where the selenium server is running. See [setting up selenium](http
 Services like Saucelabs or Browserstack also require a username or an access key to start the testing. These can be specified using the `username` and `accesskey` keys in the options object. They are automatically added to the URL in case of Saucelabs, or to the browser capabilities object in case of Browserstack. Note that the username and access key can also be specified in the Selenium URL.  
 
 ### browsers
-> _Default: `{browserName: 'chrome',version: 32}`_
+> _Default: `[{browserName: 'chrome',version: 32}]`_
 
 This can either be a string separated by commas, an array of strings, or an array of objects with the [desired capabilities](http://code.google.com/p/selenium/wiki/DesiredCapabilities). Some examples are 
 
