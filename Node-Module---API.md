@@ -31,7 +31,7 @@ The address where the selenium server is running. See [setting up selenium](http
 * `ondemand.saucelabs.com`, `ondemand.saucelabs.com/wd/hub` or `http://ondemand.saucelabs.com` to connect to selenium running on Saucelabs
 * `{ hostname: '127.0.0.1',port: 4444, user: 'username', pwd: 'password'}` to connect to selenium that is password protected locally
 
-### Selenium Username and Access key
+### username, accesskey
 > _Default: `undefined` for both username and accesskey_
 
 Services like Saucelabs or Browserstack also require a username or an access key to start the testing. These can be specified using the `username` and `accesskey` keys in the options object. They are automatically added to the URL in case of Saucelabs, or to the browser capabilities object in case of Browserstack. Note that the username and access key can also be specified in the Selenium URL.  
