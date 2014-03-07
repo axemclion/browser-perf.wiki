@@ -33,10 +33,12 @@ The address where the selenium server is running. See [setting up selenium](http
 
 ### Selenium Username and Access key
 > _Default: `undefined` for both username and accesskey_
+
 Services like Saucelabs or Browserstack also require a username or an access key to start the testing. These can be specified using the `username` and `accesskey` keys in the options object. They are automatically added to the URL in case of Saucelabs, or to the browser capabilities object in case of Browserstack. Note that the username and access key can also be specified in the Selenium URL.  
 
 ### browsers
 > _Default: `{browserName: 'chrome',version: 32}`_
+
 This can either be a string separated by commas, an array of strings, or an array of objects with the [desired capabilities](http://code.google.com/p/selenium/wiki/DesiredCapabilities). Some examples are 
 
 * `chrome, firefox`
@@ -61,6 +63,7 @@ An example is
 ```
 
 ### preScript
+>_No default value_
 
 The preScript key in the options object runs a selenium script before the metrics are measured. This is usually for logging in, setting cookies or deleting history. This should be a function and is passed the `browser` object. This should return a [Q](https://www.npmjs.org/package/q) style promise once the task is done. An prescript function looks something like this
 
@@ -94,6 +97,8 @@ The preScript key in the options object runs a selenium script before the metric
 The code is based on the [wd](https://github.com/admc/wd) module's `promiseRemote` flow. More examples [here](https://github.com/admc/wd/blob/master/examples/promise/no-chain.js).
 
 ###preScriptFile
+>_No default value_
+
 The preScript can be specified in a file instead of specifying it in the node module. The preScriptFile is `require`d into the module, and is exactly like the prescript key above. 
 
 ```javascript
@@ -104,11 +109,51 @@ module.exports = function(browser){
 ```
 
 ### actions
+>_Default: `scroll`_
+The [actions](https://github.com/axemclion/browser-perf/wiki/Architecture#wiki-actions) that should be performed on the file when the performance is measured. These actions are usually defined using a selenium script and by default, the page is just scrolled to measure for smoothness of the page. 
 
 ### metrics
+>_Default: All builtIn metrics_ 
+The different performance [metrics](https://github.com/axemclion/browser-perf/wiki/Architecture#wiki-metrics) that should be collected when the actions are performed
 
-## Full Options Object
-An example options object may look like the following
-```
+## Examples
+
+The API can be used like the following
+
+```javascript
+var browserPref = require('browser-perf');
+browserPerf('http://url-to-test.com', function(err, res){/*callback*/}, options);
 ```
 
+The options variable can be one of the following
+
+```javascript
+var options = {
+	selenium: 'http://localhost:4444',
+	browsers: ['chrome', 'firefox']
+}
+```
+
+```javascript
+var options = {
+	selenium: 'http://ondemand.saucelabs.com',
+	username: process.env.SAUCE_USERNAME,
+	accesskey: process.env.SAUCE_ACCESSKEY
+	browsers: ['chrome', 'firefox'],
+	actions: 'scroll'
+} 
+```
+
+```javascript
+var options = {
+	selenium: 'http://localhost:4444',
+	prescriptFile: 'login.js'
+	browsers: [{
+		browserName: 'chrome',
+		version: 32,
+		platform: 'WINDOWS'
+	}],
+}
+```
+
+An example to use it with Cordova is [here](https://github.com/axemclion/browser-perf/wiki/Setup-Instructions#wiki-testing-cordova-applications-for-android-44).
