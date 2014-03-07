@@ -52,18 +52,60 @@ __Note:__ _When testing Cordova apps, set the `androidActivity` and `androidPack
 An example is 
 ```javascript
 [{
-browserName: 'android',
-chromeOptions: {
-androidActivity: 'io.cordova.hellocordova.HelloCordova', // name of your activity
-androidPackage: 'io.cordova.hellocordova' // name of the package
-}
+	browserName: 'android',
+	chromeOptions: {
+		androidActivity: 'io.cordova.hellocordova.HelloCordova', // name of your activity
+		androidPackage: 'io.cordova.hellocordova' // name of the package
+	}
 }]
 ```
 
 ### preScript
 
-The preScript key
+The preScript key in the options object runs a selenium script before the metrics are measured. This is usually for logging in, setting cookies or deleting history. This should be a function and is passed the `browser` object. This should return a [Q](https://www.npmjs.org/package/q) style promise once the task is done. An prescript function looks something like this
 
+```javascript
+{
+	preScript: function(browser) {
+		return function(browser) {
+			return browser.get(cfg.page).then(function() {
+				console.log('Filling in Username');
+				return browser.elementByCssSelector('.UsernameClass')
+			}).then(function(el) {
+				return el.type('Username for site');
+			}).then(function() {
+				console.log('Filling in Password');
+				return browser.elementByCssSelector('.PasswordFieldClass');
+			}).then(function(el) {
+				return el.type(cfg.password.val);
+			}).then(function() {
+				return browser.elementByCssSelector('.SubmitButton');
+			}).then(function(el) {
+				console.log('Clicking submit');
+				return el.click();
+			}).then(function() {
+				return browser.sleep(5000);
+			});
+		}
+	}
+}
+```
+
+The code is based on the [wd](https://github.com/admc/wd) module's `promiseRemote` flow. More examples [here](https://github.com/admc/wd/blob/master/examples/promise/no-chain.js).
+
+###preScriptFile
+The preScript can be specified in a file instead of specifying it in the node module. The preScriptFile is `require`d into the module, and is exactly like the prescript key above. 
+
+```javascript
+// preScriptFile.js
+module.exports = function(browser){
+  return browser.get('loginpage.html');
+}
+```
+
+### actions
+
+### metrics
 
 ## Full Options Object
 An example options object may look like the following
