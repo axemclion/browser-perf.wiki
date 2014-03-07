@@ -18,6 +18,6 @@ where url is the url of the page to load.
 
 - *-c* *--config-file* Specify a configuration file. This config file contains the JSON object specified in this options object. Options specified in the command line override those specified in the config file. See [here](https://github.com/axemclion/browser-perf/tree/master/test/res) for sample config files. 
 
-- *--pre-script-file* A selenium script to run before starting to measure the metrics. Usually used for login
+- *--prescript-file* A selenium script to run before starting to measure the metrics. Usually used for login
 
 - *-b* *--browsers* A comma separated list of browsers. For specifying detailed browser configuration, the config file can be used. See the browser config API for details on how this can be configured. 
