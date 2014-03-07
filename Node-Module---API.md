@@ -4,7 +4,7 @@ When using it as a node module do a `require(browser-perf)` after installing it 
 
 ## Usage
 
-```
+```javascript
 var browserPref = require('browser-perf');
 browserPerf('http://url-to-test.com', function(err, res){/*callback*/}, options);
 ```
@@ -15,10 +15,15 @@ More details about the options object below.
 ## Options
 The options object is a set of key value pairs as follows
 
-### configFile __No default value__
+### configFile 
+>_No default value_
+
 A configuration file can be used to specify all the option. This is a JSON file with all the keys and values as described in this section. Any values specified directly in the object overrides the value in the configuration file. The path of this file is relative to the current working directory.
 
-### selenium __http://localhost:4444/wd/hub__
+
+### selenium 
+> _Default: http://localhost:4444/wd/hub_
+
 The address where the selenium server is running. See [setting up selenium](https://github.com/axemclion/browser-perf/wiki/Setup-Instructions#wiki-selenium-setup) on information on how to get started with selenium. This can be an object like described [here](https://github.com/admc/wd#indexed-parameters) or a URL string. Some examples of the possible values for this key are 
 
 * `http://localhost:4444/wd/hub` for a local installation of selenium
@@ -26,7 +31,39 @@ The address where the selenium server is running. See [setting up selenium](http
 * `ondemand.saucelabs.com`, `ondemand.saucelabs.com/wd/hub` or `http://ondemand.saucelabs.com` to connect to selenium running on Saucelabs
 * `{ hostname: '127.0.0.1',port: 4444, user: 'username', pwd: 'password'}` to connect to selenium that is password protected locally
 
+### Selenium Username and Access key
+> _Default: `undefined` for both username and accesskey_
+Services like Saucelabs or Browserstack also require a username or an access key to start the testing. These can be specified using the `username` and `accesskey` keys in the options object. They are automatically added to the URL in case of Saucelabs, or to the browser capabilities object in case of Browserstack. Note that the username and access key can also be specified in the Selenium URL.  
+
 ### browsers
+> _Default: `{browserName: 'chrome',version: 32}`_
+This can either be a string separated by commas, an array of strings, or an array of objects with the [desired capabilities](http://code.google.com/p/selenium/wiki/DesiredCapabilities). Some examples are 
+
+* `chrome, firefox`
+* `['chrome', 'firefox']`
+* `[{browserName: 'chrome', version: 32, chromeOptions: {args: ['--start-maximized'], loggingPrefs:{performance: 'ALL'}}}]`
+
+__Note:__ _When using any metric that relies on collecting information from Chrome's about:tracing, you should specify the platform (Windows, LINUX or OS X). This platform determines where the tracing output will be saved_
+
+___Note:__ _When using the android browser, the browserName should be `android`. Chrome should be installed on the emulator or the device and `com.chromeOptions.androidPackage` is automatically set to `com.android.chrome`_
+
+__Note:__ _When testing Cordova apps, set the `androidActivity` and `androidPackage` in the chrome options. 
+
+An example is 
+```javascript
+[{
+browserName: 'android',
+chromeOptions: {
+androidActivity: 'io.cordova.hellocordova.HelloCordova', // name of your activity
+androidPackage: 'io.cordova.hellocordova' // name of the package
+}
+}]
+```
+
+### preScript
+
+The preScript key
+
 
 ## Full Options Object
 An example options object may look like the following
