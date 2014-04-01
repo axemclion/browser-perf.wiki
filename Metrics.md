@@ -32,6 +32,25 @@ totalImageGatheringTimeInSeconds | seconds|
 globalTotalTextureUploadTimeInSeconds | seconds| 
 totalCommitCount | count| 
 
+###  RafBenchmarkingRenderingStats 
+Name | Unit | 
+-----|----- |
+droppedFrameCount | count | 
+numFramesSentToScreen | count | 
+numAnimationFrames | count | 
+
+###  RuntimePerfMetrics
+Name | Unit | 
+-----|----- |
+Layers | count | 
+PaintedArea_total | sq pixels | 
+PaintedArea_avg | sq pixels | 
+NodePerLayout_avg | count | 
+ExpensivePaints | count | 
+GCInsideAnimation | count | 
+ExpensiveEventHandlers	 count
+
+
 ### NavTimingMetrics
 These are calculated from [window.performance.timing](http://www.html5rocks.com/en/tutorials/webperformance/basics/) API in [NavTimingMetrics](https://github.com/axemclion/browser-perf/blob/master/lib/metrics/NavTimingMetrics.js). For more information about each metric, please the [W3C Specification](http://www.w3.org/TR/navigation-timing/#sec-navigation-timing-interface)
 
@@ -51,54 +70,3 @@ domContentLoadedEventEnd | ms |
 domComplete | ms | 
 loadEventStart | ms | 
 loadEventEnd | ms | 
-
-### Firefox
-Metrics in firefox are calculated using requestAnimationFrame and [mozAfterPaint](https://developer.mozilla.org/en-US/docs/Web/Reference/Events/MozAfterPaint)
-
- - dom_content_loaded_time
- - dropped_percent
- - load_time
- - mean_frame_time
- - first_paint
-
-### Internet Explorer
-Metrics are calculated using requestAnimationFrame and `window.navigation.timing.msFirstPaint`
- - dom_content_loaded_time
- - dropped_percent
- - load_time
- - mean_frame_time
- - first_paint
-
-__TODO: Use xPerf for calculating GPU timings__
-
-### Chrome
-Code ported from Chromium Telemetry Smoothness and Loading benchmarks. Data is collected from timeline (developer tools) events and about:tracing `BenchmarkInstrumentation::ImplThreadRenderingStats` and `BenchmarkInstrumentation::MainThreadRenderingStats`. Most sites use the metrics in bold for comparisons. 
-
- - average_commit_time
- - average_num_layers_drawn
- - average_num_missing_tiles
- - CompositeLayers
- - DecodeImage
- - *dom_content_loaded_time_ms*
- - dropped_percent
- - EvaluateScript
- - EventDispatch
- - FireAnimationFrame
- - first_paint
- - FunctionCall
- - GCEvent
- - *jank*
- - Layout
- - *load_time_ms*
- - *mean_frame_time*
- - *mostly_smooth*
- - Paint
- - PaintSetup
- - ParseHTML
- - percent_impl_scrolled
- - Program
- - RecalculateStyles
- - ResizeImage
- - texture_upload_count
- - TimerFire
- - total_texture_upload_time
