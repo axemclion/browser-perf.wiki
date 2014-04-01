@@ -1,4 +1,4 @@
-# Metrics
+
 The following metrics are measured. The tool is modular and other custom metrics can be added. 
 
 ### GpuBenchmarkingRenderingStats
