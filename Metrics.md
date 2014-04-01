@@ -1,5 +1,25 @@
 # Metrics
-The following metrics are measured. The tool is modular and more custom metrics can be added. 
+The following metrics are measured. The tool is modular and other custom metrics can be added. 
+
+## NavTimingMetrics
+These are calculated from [window.performance.timing](http://www.html5rocks.com/en/tutorials/webperformance/basics/) API in [NavTimingMetrics](https://github.com/axemclion/browser-perf/blob/master/lib/metrics/NavTimingMetrics.js). For more information about each metric, please the [W3C Specification](http://www.w3.org/TR/navigation-timing/#sec-navigation-timing-interface)
+
+Name | Unit |
+-----|:----:|
+fetchStart | ms | 
+domainLookupStart |  ms | 
+domainLookupEnd | ms | 
+connectStart | ms | 
+connectEnd | ms | 
+requestStart | ms | 
+responseStart | ms | 
+domLoading | ms | 
+domInteractive | ms | 
+domContentLoadedEventStart | ms | 
+domContentLoadedEventEnd | ms | 
+domComplete | ms | 
+loadEventStart | ms | 
+loadEventEnd | ms | 
 
 ### Firefox
 Metrics in firefox are calculated using requestAnimationFrame and [mozAfterPaint](https://developer.mozilla.org/en-US/docs/Web/Reference/Events/MozAfterPaint)
