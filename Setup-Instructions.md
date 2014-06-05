@@ -5,6 +5,8 @@ Browser-perf requires selenium to launch the browsers and collect metrics. The f
 ## Selenium Setup
 
 ### Local  Installation
+If you have brew, run `brew install selenium-server-standalone`. You can run it with `selenium-server`.
+
 1. Ensure that you have Java installed. 
 2. Download [Selenium Server (formerly the Selenium RC Server)](http://docs.seleniumhq.org/download/)
 3. Download the latest WebDriver for Chrome from [here](http://chromedriver.storage.googleapis.com/index.html) for your operating system.
