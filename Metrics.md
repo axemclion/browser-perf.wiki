@@ -1,5 +1,7 @@
 The following metrics are measured. The tool is modular and other custom metrics can be added. 
 
+> [Work in progress, filling this up now]
+
 ### GpuBenchmarkingRenderingStats
 
 This data is obtained using the [GpuBenchmarkingRenderingStats](https://github.com/axemclion/browser-perf/blob/master/lib/metrics/GpuBenchmarkingRenderingStats.js) metric. It picks up the raw data that is obtained from `window.chrome.gpuBenchmarking.renderingStats()` function which is available when chrome is launched with `--enable-gpu-benchmarking` and `--enable-thread-composting` command line switches. 
