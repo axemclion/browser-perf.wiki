@@ -2,42 +2,27 @@ The following metrics are measured. The tool is modular and other custom metrics
 
 > [Work in progress, filling this up now]
 
-### GpuBenchmarkingRenderingStats
-
-This data is obtained using the [GpuBenchmarkingRenderingStats](https://github.com/axemclion/browser-perf/blob/master/lib/metrics/GpuBenchmarkingRenderingStats.js) metric. It picks up the raw data that is obtained from `window.chrome.gpuBenchmarking.renderingStats()` function which is available when chrome is launched with `--enable-gpu-benchmarking` and `--enable-thread-composting` command line switches. 
-Some of these metrics may change when the properties of the the `renderingStats()` function may change. 
-
-*These metrics are only available for Chrome*
+### Chrome Timeline Metrics
+These metrics are obtained from the Chrome Developer Tools timeline. They are the same metrics you see in the timeline when a web page is profiled. 
 
 Name | Unit | Description
 -----|----- | -------------
-numImplThreadScrolls | ms| 
-totalPixelsPainted | ms| 
-solidColorTilesAnalyzed | ms| 
-numMissingTiles | ms| 
-numLayersDrawn | ms| 
-globalTextureUploadCount | count| 
-totalPixelsRecorded | ms| 
-totalDeferredImageCacheHitCount | count| 
-totalPixelsRasterized | ms| 
-textureUploadCount | count| 
-totalPaintTimeInSeconds | seconds| 
-totalTextureUploadTimeInSeconds | seconds| 
-totalRasterizeTimeInSeconds | seconds| 
-totalDeferredImageDecodeCount | count| 
-totalRecordTimeInSeconds | seconds| 
-totalRasterizeTimeForNowBinsOnPendingTree | ms| 
-bestRasterizeTimeInSeconds | seconds| 
-globalTotalProcessingCommandsTimeInSeconds | seconds| 
-totalProcessingCommandsTimeInSeconds | seconds| 
-totalTilesAnalyzed | ms| 
-totalCommitTimeInSeconds | seconds| 
-numMainThreadScrolls | ms| 
-totalImageGatheringCount | count| 
-totalDeferredImageDecodeTimeInSeconds | seconds| 
-totalImageGatheringTimeInSeconds | seconds| 
-globalTotalTextureUploadTimeInSeconds | seconds| 
-totalCommitCount | count| 
+CompositeLayers  | ms | The time spent compositing rendering layers into a screen image|
+DecodeImage  | ms | The time spent decoding images|
+EvaluateScript  | ms | The time spent evaluating the page's scripts|
+EventDispatch  | ms | The time spent executing event handlers|
+FireAnimationFrame  | ms | The time spent handling scheduled animation frame events|
+FunctionCall  | ms | The time spent executing calls to top-level Javascript functions|
+GCEvent  | ms | The time spent doing garbage collection during script execution|
+Layout  | ms | The time spent on (re)flow, or constructing the rendering tree from the DOM tree|
+Paint  | ms | The time spent rasterizing the page into bitmaps|
+PaintSetup  | ms | The time spent converting DOM elements into a display list of drawing commands to paint|
+ParseHTML  | ms | The time spent executing the engine's HTML parsing algorithm|
+Program  | ms | The total time for all actions to render the page |
+RecalculateStyles  | ms | The time spent recalculating element styling, when a reflow occurs|
+TimerFire  | ms | The time spent executing timer-triggered handlers|
+XHRReadyStateChange  | ms | The time spent handling handling changes to the ready state of XMLHTTPRequest's|
+
 
 ###  RafBenchmarkingRenderingStats 
 Name | Unit | 
