@@ -46,6 +46,12 @@ ExpensiveEventHandlers	 count
 ### NavTimingMetrics
 These are calculated from [window.performance.timing](http://www.html5rocks.com/en/tutorials/webperformance/basics/) API in [NavTimingMetrics](https://github.com/axemclion/browser-perf/blob/master/lib/metrics/NavTimingMetrics.js). For more information about each metric, please the [W3C Specification](http://www.w3.org/TR/navigation-timing/#sec-navigation-timing-interface)
 
+Each of these numbers in the metrics indicate the time elapsed after the previous event. 
+
+The order of the event flow is 
+
+![Navigation Timing API](http://www.w3.org/TR/navigation-timing/timing-overview.png)
+
 Name | Unit | Description
 -----|:----:| -----------
 connectStart| ms | The time immediately before the user agent started establishing the connection to the server to retrieve the document
