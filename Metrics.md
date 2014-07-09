@@ -25,24 +25,27 @@ RecalculateStyles  | ms | The time spent recalculating element styling, when a r
 TimerFire  | ms | The time spent executing timer-triggered handlers|
 XHRReadyStateChange  | ms | The time spent handling handling changes to the ready state of XMLHTTPRequest's|
 
+### Chrome Tracing Metrics
+Name | Unit | Description
+-----| ---- | ------------
+Mean Frame Time | ms | Average time taken to render each frame
 
-###  RafBenchmarkingRenderingStats 
-Name | Unit | 
------|----- |
-droppedFrameCount | count | 
-numFramesSentToScreen | count | 
-numAnimationFrames | count | 
+###  Request Animation Frame Metrics
+Name | Unit | Description
+-----|----- | ------------
+droppedFrameCount | count | The number of frames produced by the GPU were over 16.6ms apart
+numFramesSentToScreen | count | The number of frames the GPU sent to the screen
+numAnimationFrames | count | Total number of times requestAnimationFrame was called
 
-###  RuntimePerfMetrics
-Name | Unit | 
------|----- |
-Layers | count | 
-PaintedArea_total | sq pixels | 
-PaintedArea_avg | sq pixels | 
-NodePerLayout_avg | count | 
-ExpensivePaints | count | 
-GCInsideAnimation | count | 
-ExpensiveEventHandlers	 count
+###  Runtime PerfMetrics
+Name | Unit | Description
+-----|----- | ---------
+ExpensiveEventHandlers| count | The number of event handlers that took more than 16ms
+ExpensivePaints| count | The number of paints that took more than 16ms
+GCInsideAnimation| count | The number of times Garbage was called during the scroll
+Layers| count | The number of layers used for rendering
+NodePerLayout| count | The number of nodes that need to be updated during layout
+PaintedArea| sq.pixels| The amount of space painted during paints
 
 
 ### NavTimingMetrics
