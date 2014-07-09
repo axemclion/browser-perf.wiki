@@ -5,6 +5,8 @@ The following metrics are measured. The tool is modular and other custom metrics
 ### Chrome Timeline Metrics
 These metrics are obtained from the Chrome Developer Tools timeline. They are the same metrics you see in the timeline when a web page is profiled. 
 
+![Chrome Developer Tools timeline view](http://i.stack.imgur.com/LfmGd.jpg)
+
 Name | Unit | Description
 -----|----- | -------------
 CompositeLayers  | ms | The time spent compositing rendering layers into a screen image|
