@@ -46,19 +46,21 @@ ExpensiveEventHandlers	 count
 ### NavTimingMetrics
 These are calculated from [window.performance.timing](http://www.html5rocks.com/en/tutorials/webperformance/basics/) API in [NavTimingMetrics](https://github.com/axemclion/browser-perf/blob/master/lib/metrics/NavTimingMetrics.js). For more information about each metric, please the [W3C Specification](http://www.w3.org/TR/navigation-timing/#sec-navigation-timing-interface)
 
-Name | Unit |
------|:----:|
-fetchStart | ms | 
-domainLookupStart |  ms | 
-domainLookupEnd | ms | 
-connectStart | ms | 
-connectEnd | ms | 
-requestStart | ms | 
-responseStart | ms | 
-domLoading | ms | 
-domInteractive | ms | 
-domContentLoadedEventStart | ms | 
-domContentLoadedEventEnd | ms | 
-domComplete | ms | 
-loadEventStart | ms | 
-loadEventEnd | ms | 
+Name | Unit | Description
+-----|:----:| -----------
+connectStart| ms | The time immediately before the user agent started establishing the connection to the server to retrieve the document
+connectEnd| ms | The time immediately after the user agent finished establishing the connection to the server to retrieve the document
+domComplete| ms | The time immediately before the user agent set the document's readiness to complete
+domContentLoadedEventStart| ms | The time immediately before the user agent fired the DOMContentLoaded event
+domContentLoadedEventEnd| ms | The time immediately after the document's DOMContentLoaded event completed
+domInteractive| ms | The time immidiately before the user agent set the document's readiness to interactive
+domLoading| ms | The time immidiately before the user agent set the document's readiness to loading
+domainLookupStart| ms | The time immediately before the user agent started the domain name lookup for the document
+domainLookupEnd| ms | The time immidiately after the user agent finishes the domain name lookup for the document
+fetchStart| ms | The time immediately before the user agent checks caches for resources OR starts fetching resources
+firstPaint| ms | The time immediately before the first paint occurred
+loadEventStart| ms | The time immediately before the load event was fired for the document
+loadEventEnd| ms | The time the load event for the document completed
+requestStart| ms | The time immediately before the user agent started requesting the document from the server
+responseStart| ms | The time immediately after the user agent received the first byte of the server's response to the document request
+
