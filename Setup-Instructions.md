@@ -8,7 +8,7 @@ This page describes the various steps to get started with browser-perf. You can 
 - Desktop browsers (Chrome, Safari, Firefox, IE) hosted on the cloud [➤](https://github.com/axemclion/browser-perf/wiki/Setup-Instructions#testing-browsers-on-the-cloud---saucelabs-or-browserstack)
 
 > Though tests are run using the command line, the [Node API](https://github.com/axemclion/browser-perf/wiki/Node-Module---API) can also be used to run the tests. 
-> The examples below record metrics when the page is scrolled. Other actions can also used when recording metrics. 
+> The examples below record metrics when the page is scrolled. Other actions can also used when recording metrics and can be specified [like this](https://github.com/axemclion/browser-perf/wiki/Node-Module---API#actions).
 
 ## Testing Desktop Browsers locally
 For testing any local browser, a selenium server is needed. Look at [this section](#installing-and-running-selenium) for more information about installing and running Selenium. 
@@ -63,11 +63,13 @@ $ browser-perf --selenium=http://localhost:9515 --browsers=android http://yourwe
 3. The app must already be installed on the device. 
 4. The emulator must be started, or the device must be connected. 
 5. Note that the `androidActivity` and `androidPackage` need to be changed according to your app. No browser is specified. 
+6. Run browser-perf with the config file. 
 
 ### iOS 
 1. Install [Appium](http://appium.io) using `npm install -g appium` and follow its [setup instructions](http://appium.io/getting-started.html?lang=en).
-2. Run `appium` and start browser-perf with a [config file like this](https://github.com/axemclion/browser-perf/blob/master/test/res/ios-hybrid-appium.config.json). 
-3. Note that the `bundleId` and `app` must be change. `app` must point to an ipa or a zip file's absolute location. 
+2. Note that the `bundleId` and `app` must be change. `app` must point to an ipa or a zip file's absolute location. 
+3. Run `appium` and start browser-perf with a [config file like this](https://github.com/axemclion/browser-perf/blob/master/test/res/ios-hybrid-appium.config.json). 
+
 
 ## Testing Browsers on the Cloud - Saucelabs or Browserstack
 1. [Saucelabs](http://saucelabs.com) and [Browserstack](http://browserstack.com) provides hosted selenium. You would just need to connect to their servers. Note that if the site under test is not accessible over the internet, the [tunnel](https://github.com/jmreidy/sauce-tunnel) module may need to be used. 
