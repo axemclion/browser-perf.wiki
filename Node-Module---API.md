@@ -110,10 +110,33 @@ module.exports = function(browser){
 
 ### actions
 >_Default: `scroll`_
-The [actions](https://github.com/axemclion/browser-perf/wiki/Architecture#wiki-actions) that should be performed on the file when the performance is measured. These actions are usually defined using a selenium script and by default, the page is just scrolled to measure for smoothness of the page. 
+
+The [actions](https://github.com/axemclion/browser-perf/wiki/Architecture#wiki-actions) that should be performed on the file when the performance is measured. By default, the page is scrolled to measure for smoothness of the page. Other custom interactions (like clicks, swipes, etc) can also be added using custom scripts. To add a custom action, specify the function in the configuration object, like
+
+```javascript
+{ 
+   // ... other properties
+   actions: require('custom-action.js')(args)
+}
+```
+
+The `custom-action.js` file can look something like the following. 
+
+```javascript
+module.exports = function(cfg) {
+        // cfg - The configuration object. args, from the example above.  
+	return function(browser) {
+            // browser is created using wd.promiseRemote()
+            // More info about wd at https://github.com/admc/wd 
+	    return browser.sleep(cfg || 5000);
+	}
+};
+```
+The `browser` object creating from [wd](https://github.com/admc/wd) library adds the ability to perform selenium actions like clicks, execute js, etc. 
 
 ### metrics
 >_Default: All builtIn metrics_ 
+
 The different performance [metrics](https://github.com/axemclion/browser-perf/wiki/Architecture#wiki-metrics) that should be collected when the actions are performed
 
 ## Examples
