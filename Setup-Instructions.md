@@ -9,6 +9,7 @@ This page describes the various steps to get started with browser-perf. You can 
 
 > Though tests are run using the command line, the [Node API](https://github.com/axemclion/browser-perf/wiki/Node-Module---API) can also be used to run the tests. 
 
+
 > The examples below record metrics when the page is scrolled. Other actions can also used when recording metrics and can be specified [like this](https://github.com/axemclion/browser-perf/wiki/Node-Module---API#actions).
 
 ## Testing Desktop Browsers locally
