@@ -2,14 +2,15 @@
 
 This page describes the various steps to get started with browser-perf. You can use browser-perf to test the following 3 categories of browsers
 
-- Desktop browsers (Chrome, Safari, Firefox, IE) on your local machine
-- Mobile browsers and Cordova/Hybrid/WebView apps on emulator and real devices go
-- Desktop browsers (Chrome, Safari, Firefox, IE) hosted on the cloud.  
+- Desktop browsers (Chrome, Safari, Firefox, IE) on your local machine [go](#testing-desktop-browsers-locally)
+- Mobile browsers [go](https://github.com/axemclion/browser-perf/wiki/Setup-Instructions#testing-mobile-browsers)
+- Cordova/Hybrid/WebView apps on emulator and real devices [go](https://github.com/axemclion/browser-perf/wiki/Setup-Instructions#testing-mobile-cordova-webviewhybrid-applications)
+- Desktop browsers (Chrome, Safari, Firefox, IE) hosted on the cloud [go](https://github.com/axemclion/browser-perf/wiki/Setup-Instructions#testing-browsers-on-the-cloud---saucelabs-or-browserstack)
 
 Though tests are run using the command line, the [Node API](https://github.com/axemclion/browser-perf/wiki/Node-Module---API) can also be used to run the tests. 
 
-## Testing Desktop Browsers locally [local]
-For testing any local browser, a selenium server is needed. Look at this section for more information about installing and running Selenium. 
+## Testing Desktop Browsers locally
+For testing any local browser, a selenium server is needed. Look at [this section](#installing-and-running-selenium) for more information about installing and running Selenium. 
 
 ### Chrome
 [ChromeDriver](https://sites.google.com/a/chromium.org/chromedriver/) needs to be downloaded from [here](https://sites.google.com/a/chromium.org/chromedriver/downloads). You can either start Chromedriver with selenium using `java -jar selenium-server-standalone-2.40.0.jar -Dwebdriver.chrome.driver=chromedriver.exe` or directly by opening the executable . Note that when started directly, the port and path of selenium would be different and the configuration file needs to reflect this. 
@@ -72,7 +73,9 @@ $ browser-perf --selenium=http://localhost:9515 --browsers=android http://yourwe
 2. Set the `selenium` option for the command line or your node module to `ondemand.saucelabs.com` or `hub.browserstack.com`.
 3. Set the `username` and `accesskey` parameters to the corresponding user name and access key. This tool will automatically take care of adding the credentials either to the capabilities in case of browserstack or to the selenium url in case of saucelabs. 
 
-## Installing and running Selenium [selenium]
+--- 
+
+## Installing and running Selenium
 1. Ensure that you have java installed
 2. Download Selenium [Selenium Server (formerly the Selenium RC Server)](http://docs.seleniumhq.org/download/)
 3. Start the selenium server locally using `java -jar selenium-server-standalone-2.40.0.jar -Dwebdriver.chrome.driver=chromedriver.exe`. __Don't forget to correct the filename of the jar and Chrome driver file__
