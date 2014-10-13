@@ -7,7 +7,8 @@ This page describes the various steps to get started with browser-perf. You can 
 - Cordova/Hybrid/WebView apps on emulator and real devices [➤](https://github.com/axemclion/browser-perf/wiki/Setup-Instructions#testing-mobile-cordova-webviewhybrid-applications)
 - Desktop browsers (Chrome, Safari, Firefox, IE) hosted on the cloud [➤](https://github.com/axemclion/browser-perf/wiki/Setup-Instructions#testing-browsers-on-the-cloud---saucelabs-or-browserstack)
 
-Though tests are run using the command line, the [Node API](https://github.com/axemclion/browser-perf/wiki/Node-Module---API) can also be used to run the tests. 
+> Though tests are run using the command line, the [Node API](https://github.com/axemclion/browser-perf/wiki/Node-Module---API) can also be used to run the tests. 
+> The examples below record metrics when the page is scrolled. Other actions can also used when recording metrics. 
 
 ## Testing Desktop Browsers locally
 For testing any local browser, a selenium server is needed. Look at [this section](#installing-and-running-selenium) for more information about installing and running Selenium. 
