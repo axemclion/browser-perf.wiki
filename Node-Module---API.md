@@ -47,9 +47,9 @@ This can either be a string separated by commas, an array of strings, or an arra
 
 __Note:__ _When using any metric that relies on collecting information from Chrome's about:tracing, you should specify the platform (Windows, LINUX or OS X). This platform determines where the tracing output will be saved_
 
-___Note:__ _When using the android browser, the browserName should be `android`. Chrome should be installed on the emulator or the device and `com.chromeOptions.androidPackage` is automatically set to `com.android.chrome`_
+__Note:__  _When using the chrome browser on android, the browserName should be `android`. Chrome should be installed on the emulator or the device and `chromeOptions.androidPackage` is automatically set to `com.android.chrome`_
 
-__Note:__ _When testing Cordova apps, set the `androidActivity` and `androidPackage` in the chrome options in case of Android. In case of Cordova iOS apps, set the app and bundleId parameters. 
+__Note:__  _When testing Cordova apps, set the `androidActivity` and `androidPackage` in the chrome options in case of Android. In case of Cordova iOS apps, set the app and bundleId parameters._
 
 An example is 
 ```javascript
