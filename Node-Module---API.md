@@ -116,7 +116,7 @@ The [actions](https://github.com/axemclion/browser-perf/wiki/Architecture#wiki-a
 ```javascript
 { 
    // ... other properties
-   actions: require('custom-action.js')(args)
+   actions: [require('custom-action.js')(args)],
 }
 ```
 
