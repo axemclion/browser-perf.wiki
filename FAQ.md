@@ -4,7 +4,24 @@
 Use the browser-perf [node module](https://github.com/axemclion/browser-perf/wiki/Node-Module---API), and define [custom actions](https://github.com/axemclion/browser-perf/wiki/Node-Module---API#actions). 
 
 ### How can I test a page that requires login?
-You can [use the `prescript` option](https://github.com/axemclion/browser-perf/wiki/Node-Module---API#prescript) to log in and ensure that a cookie is set. When running the test, the cookie will still be used and you will be able to test the page as a logged in user. 
+You can [use the `prescript` option](https://github.com/axemclion/browser-perf/wiki/Node-Module---API#prescript) to log in and ensure that a cookie is set. When running the test, the cookie will still be used and you will be able to test the page as a logged in user. For example, with the node API, pass the following to the `prescript` option.
+
+```javascript
+... // other config options for browser-perf
+prescript: browserPerf.actions.login({
+  username: {
+    field: 'CSS_for_Username_textbox_in_form',
+    value: 'Username_to_be_typed'
+  },
+  password: {
+   field: 'CSS_for_Password_textbox_in_form',
+   value: 'password_to_be_typed'
+  },
+  submit:{
+    field: 'Submit_Button_CSS_Selector_In_Form'
+  }
+})
+```
 
 ### Any recommendations on how to store and view this data later? 
 [Perfjankie](http://npmjs.org/package/perfjankie) is a module built on top of browser-perf that saves the results and HTML to display graphs in a CouchDB database. We use it for generating graphs like [this](http://nparashuram.com/perfslides/perfkankie) and [this](http://nparashuram.com/bootstrap-perf). 
