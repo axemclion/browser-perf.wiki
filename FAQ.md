@@ -11,6 +11,7 @@ You can [use the `prescript` option](https://github.com/axemclion/browser-perf/w
 
 ### What if I run into errors/cannot run the tests? 
 The steps to debug the issue would be 
+
 1. Is selenium running?
 2. Can you open a browser using selenium? You can use the [wd](http://npmjs.org/package/wd) module directly to see if selenium works. 
 3. Run browser-perf with a `debug` flag and `verbose` flags. This will leave the browser windows open after the tests and give you extensive logging.
