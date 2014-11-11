@@ -137,7 +137,60 @@ The `browser` object creating from [wd](https://github.com/admc/wd) library adds
 ### metrics
 >_Default: All builtIn metrics_ 
 
-The different performance [metrics](https://github.com/axemclion/browser-perf/wiki/Architecture#wiki-metrics) that should be collected when the actions are performed
+The different performance [metrics](https://github.com/axemclion/browser-perf/wiki/Architecture#wiki-metrics) that should be collected when the actions are performed. These metrics include details like frame rates, layouts, paints, etc. 
+
+#### log
+>_Default: undefined_
+
+Specify custom logging when integrating with your logging system. Specified as function indicating 5 logging levels. External loggers like [bunyan](http://npmjs.org/package/bunyan) can also be used since they expose similar levels. 
+```javascript
+log: {
+error: function(){},
+warn: function(){},
+info: function(){},
+debug: function(){},
+trace: function(){}
+}
+```
+
+Can also be specified as a single function, which will be used for all the levels. Specifying `verbose` flag on command line enables all levels above except trace.  
+
+#### debugBrowser
+> _Default: false_
+A value of true indicates that the browser window is left open after the tests. Useful when you want to inspect what happens during the tests. 
+
+## Additional properties
+browser-perf also exposed the following additional properties for convenience.
+```javascript
+var browserPerf = require('browser-perf');
+browserPerf.docs, browserPerf.actions, browserPerf.runner are available. 
+```
+
+### docs
+The docs property exposes documentation that each metric generates. `browserPerf.docs.metrics` returns all the available metrics with documentation. 
+
+### actions
+Exposes functions that can be passed to the [actions](https://github.com/axemclion/browser-perf/wiki/Node-Module---API#actions) or [preScript](https://github.com/axemclion/browser-perf/wiki/Node-Module---API#prescript) configuration option. Typically used to configure the action, like set the username/password in case of login action. For example
+
+```javascript
+... // other config options for browser-perf
+actions: [browserPerf.actions.login({
+  username: {
+    field: 'CSS_for_Username_textbox_in_form',
+    value: 'Username_to_be_typed'
+  },
+  password: {
+   field: 'CSS_for_Password_textbox_in_form',
+   value: 'password_to_be_typed'
+  },
+  submit:{
+    field: 'Submit_Button_CSS_Selector_In_Form'
+  }
+})]
+```
+
+### runner
+A way to use browser-perf with other selenium frameworks. More documentation about this coming soon. 
 
 ## Examples
 
