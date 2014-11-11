@@ -20,8 +20,8 @@ Check out [these instructions](https://github.com/axemclion/browser-perf/wiki/Se
 ## Architecture
 [Here](https://github.com/axemclion/browser-perf/wiki/Architecture) are some details about how the tool works. 
 
-## More information
-See all the [wiki pages](https://github.com/axemclion/browser-perf/wiki/_pages) for more information. You can also look at the *[FAQ](https://github.com/axemclion/browser-perf/wiki/FAQ)* for commonly asked questions. 
+## More information/FAQ
+See all the [wiki pages](https://github.com/axemclion/browser-perf/wiki/_pages) for more information. You can also look at the **[FAQ](https://github.com/axemclion/browser-perf/wiki/FAQ)** for commonly asked questions. 
 
 ## Contact
 If you run into issues when trying to get this set up, please [contact me](http://twitter.com/nparashuram). 
