@@ -1,6 +1,6 @@
 The following metrics are measured. The tool is modular and other custom metrics can be added. 
 
-> [Work in progress, filling this up now]
+> Please use [browserPerf.docs.metric](https://github.com/axemclion/browser-perf/wiki/Node-Module---API#browserperfdocs) to programmatically get the list of all metrics with documentation. All metrics are also defined in JSON under the docs directory in the project. 
 
 ### Chrome Timeline Metrics
 These metrics are obtained from the Chrome Developer Tools timeline. They are the same metrics you see in the timeline when a web page is profiled. 
