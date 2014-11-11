@@ -3,7 +3,7 @@
 This page describes the various steps to get started with browser-perf. You can use browser-perf to test the following categories of browsers
 
 - Desktop browsers (Chrome, Safari, Firefox, IE) on your local machine [➤](#testing-desktop-browsers-locally)
-- Mobile browsers [➤](https://github.com/axemclion/browser-perf/wiki/Setup-Instructions#testing-mobile-browsers)
+- Mobile browsers on device or emulator [➤](https://github.com/axemclion/browser-perf/wiki/Setup-Instructions#testing-mobile-browsers)
 - Cordova/Hybrid/WebView apps on emulator and real devices [➤](https://github.com/axemclion/browser-perf/wiki/Setup-Instructions#testing-mobile-cordova-webviewhybrid-applications)
 - Desktop browsers (Chrome, Safari, Firefox, IE) hosted on the cloud [➤](https://github.com/axemclion/browser-perf/wiki/Setup-Instructions#testing-browsers-on-the-cloud---saucelabs-or-browserstack)
 
