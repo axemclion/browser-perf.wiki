@@ -1,6 +1,6 @@
 # Getting Started
 
-This page describes the various steps to get started with browser-perf. You can use browser-perf to test the following 3 categories of browsers
+This page describes the various steps to get started with browser-perf. You can use browser-perf to test the following categories of browsers
 
 - Desktop browsers (Chrome, Safari, Firefox, IE) on your local machine [➤](#testing-desktop-browsers-locally)
 - Mobile browsers [➤](https://github.com/axemclion/browser-perf/wiki/Setup-Instructions#testing-mobile-browsers)
