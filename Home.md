@@ -1,4 +1,3 @@
-# browser-perf
 
 ## What is browser-perf ?
 [browser-perf](http://npmjs.org/package/browser-perf) is a NodeJS based tool that picks up performance data from browser developer tools and converts them to  metrics like frame rates, expensive event handlers, paints, layouts, etc. It runs tests on real browsers using the [Selenium Web driver](http://docs.seleniumhq.org/projects/webdriver/) to mimic typical user interactions like clicking buttons, scrolling a page or typing in content. 
