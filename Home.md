@@ -24,5 +24,9 @@ Quick Start: Install using `npm install -g browser-perf`, run selenium and then 
 ## More information/FAQ
 See all the [wiki pages](https://github.com/axemclion/browser-perf/wiki/_pages) for more information. You can also look at the **[FAQ](https://github.com/axemclion/browser-perf/wiki/FAQ)** for commonly asked questions. 
 
+## Other Articles/Videos
+* Demo of browser-perf command line [link](https://www.youtube.com/watch?v=0HmAFrUCIUI)
+* Using browser-perf for Cordova apps [link](https://www.youtube.com/watch?v=TG_eTe_H-s4)
+
 ## Contact
 If you run into issues when trying to get this set up, please [contact me](http://twitter.com/nparashuram). 
