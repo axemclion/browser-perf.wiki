@@ -166,10 +166,10 @@ var browserPerf = require('browser-perf');
 browserPerf.docs, browserPerf.actions, browserPerf.runner are available. 
 ```
 
-### docs
+### browserPerf.docs
 The docs property exposes documentation that each metric generates. `browserPerf.docs.metrics` returns all the available metrics with documentation. 
 
-### actions
+### browserPerf.actions
 Exposes functions that can be passed to the [actions](https://github.com/axemclion/browser-perf/wiki/Node-Module---API#actions) or [preScript](https://github.com/axemclion/browser-perf/wiki/Node-Module---API#prescript) configuration option. Typically used to configure the action, like set the username/password in case of login action. For example
 
 ```javascript
@@ -189,7 +189,7 @@ actions: [browserPerf.actions.login({
 })]
 ```
 
-### runner
+### browserPerf.runner
 A way to use browser-perf with other selenium frameworks. More documentation about this coming soon. 
 
 ## Examples
