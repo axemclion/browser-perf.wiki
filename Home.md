@@ -1,21 +1,29 @@
 # browser-perf
 
-- Is a NodeJS based tool
-- For measuring browser performance metrics (like layout, paint, dom load or frame times) 
-- For Web pages, Cordova/Phonegap and other Hybrid applications. 
-- Metrics are measured when scrolling the web page, or during a Checkout workflow defined using Selenium.  
-- Tool collects the metrics from sources like `about:tracing`, Chrome Devtools timeline, IE UI Responsiveness tab, Xperf, etc. 
-- Monitor this information regularly by integrating the tool with continuous integration systems. 
+## What is browser-perf ?
+[browser-perf](http://npmjs.org/package/browser-perf) is a NodeJS based tool that picks up performance data from browser developer tools and converts them to  metrics like frame rates, expensive event handlers, paints, layouts, etc. It runs tests on real browsers using the [Selenium Web driver](http://docs.seleniumhq.org/projects/webdriver/) to mimic typical user interactions like clicking buttons, scrolling a page or typing in content. 
 
-# Getting started
-Browser-perf can collect metrics on various environments including local safari, chrome, ie, mobile browsers on iOS/Android and even cloud based browser. Check out [these instructions](https://github.com/axemclion/browser-perf/wiki/Setup-Instructions) to get started. 
+## Why browser-perf ?
+Delivering web page content to users as quickly as possible is important. It is equally important to ensure that this downloaded content provides a smooth and responsive user experience. Page scrolls that are [Janky](http://jankfree.org), delays when typing in text boxes or choppy animations are just as bad as pages that take a long time to load. Users spend longer using the page than waiting for it to load and we should ensure that the page renders at 60 frames per second at all times. 
 
-# Usage
+Most modern web browsers have [tools](http://i.imgur.com/zR2f1.gif) that could help identify the [various things that could slow a web page]( http://calendar.perfplanet.com/2013/the-runtime-performance-checklist/) down. However, rapid release cycles make it hard to do regular performance audits. Tools exist to [automate network performance](https://github.com/addyosmani/psi/) audits. It would be great to have a tool that automate the rendering perf audits too. 
+
+## How can I use if for my website? 
+Check out [these instructions](https://github.com/axemclion/browser-perf/wiki/Setup-Instructions) to get started. 
 * [Command Line](https://github.com/axemclion/browser-perf/wiki/Command-Line-Usage)
 * As a [Node Module](https://github.com/axemclion/browser-perf/wiki/Node-Module---API)
 
-# Architecture
+## Which browsers are supported
+* On your local machine - Safari, Chrome, Firefox, IE
+* On the cloud - Saucelabs, Browserstack
+* On Device and Emulators - iOS and Chrome on Android
+* Hybrid/Cordova App
+
+## Architecture
 [Here](https://github.com/axemclion/browser-perf/wiki/Architecture) are some details about how the tool works. 
 
-# More information
+## More information
 See all the [wiki pages](https://github.com/axemclion/browser-perf/wiki/_pages) for more information. 
+
+## Contact
+If you run into issues when trying to get this set up, please [contact me](http://twitter.com/nparashuram). 
