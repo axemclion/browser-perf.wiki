@@ -12,7 +12,7 @@ Quick Start: Install using `npm install -g browser-perf`, run selenium and then 
 * [Command Line](https://github.com/axemclion/browser-perf/wiki/Command-Line-Usage)
 * As a [Node Module](https://github.com/axemclion/browser-perf/wiki/Node-Module---API)
 
-## Which browsers are supported
+## Supported browsers
 * On your local machine - Safari, Chrome, Firefox, IE
 * On the cloud - Saucelabs, Browserstack
 * On Device and Emulators - iOS and Chrome on Android
@@ -24,7 +24,7 @@ Quick Start: Install using `npm install -g browser-perf`, run selenium and then 
 ## More information/FAQ
 See all the [wiki pages](https://github.com/axemclion/browser-perf/wiki/_pages) for more information. You can also look at the **[FAQ](https://github.com/axemclion/browser-perf/wiki/FAQ)** for commonly asked questions. 
 
-## Other Articles/Videos
+## Videos/Demos
 * Demo of browser-perf command line [link](https://www.youtube.com/watch?v=0HmAFrUCIUI)
 * Using browser-perf for Cordova apps [link](https://www.youtube.com/watch?v=TG_eTe_H-s4)
 
