@@ -8,6 +8,7 @@ Most modern web browsers have [tools](http://i.imgur.com/zR2f1.gif) that could h
 
 ## How can I use if for my website? 
 Check out [these instructions](https://github.com/axemclion/browser-perf/wiki/Setup-Instructions) to get started. 
+Quick Start: Install using `npm install -g browser-perf`, run selenium and then run `browser-perf http://yoursite.com --verbose` to test on Chrome. 
 * [Command Line](https://github.com/axemclion/browser-perf/wiki/Command-Line-Usage)
 * As a [Node Module](https://github.com/axemclion/browser-perf/wiki/Node-Module---API)
 
