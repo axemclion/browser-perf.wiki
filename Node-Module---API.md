@@ -5,7 +5,7 @@ When using it as a node module do a `require(browser-perf)` after installing it 
 ## Usage
 
 ```javascript
-var browserPref = require('browser-perf');
+var browserPerf = require('browser-perf');
 browserPerf('http://url-to-test.com', function(err, res){/*callback*/}, options);
 ```
 
