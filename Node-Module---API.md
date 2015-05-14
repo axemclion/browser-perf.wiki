@@ -111,7 +111,7 @@ module.exports = function(browser){
 ### actions
 >_Default: `scroll`_
 
-The [actions](https://github.com/axemclion/browser-perf/wiki/Architecture#wiki-actions) that should be performed on the file when the performance is measured. By default, the page is scrolled to measure for smoothness of the page. Other custom interactions (like clicks, swipes, etc) can also be added using custom scripts. To add a custom action, specify the function in the configuration object, like
+The [actions](https://github.com/axemclion/browser-perf/wiki/Architecture#wiki-actions) that should be performed on the page when the performance is measured. By default, the page is scrolled to measure for smoothness of the page. Other custom interactions (like clicks, swipes, etc) can also be added using custom scripts. To add a custom action, specify the function in the configuration object, like
 
 ```javascript
 { 
