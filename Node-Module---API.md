@@ -132,7 +132,9 @@ module.exports = function(cfg) {
 	}
 };
 ```
-The `browser` object creating from [wd](https://github.com/admc/wd) library adds the ability to perform selenium actions like clicks, execute js, etc. 
+The `browser` object creating from [wd](https://github.com/admc/wd) library adds the ability to perform selenium actions like clicks, execute js, etc.
+
+Please note that custom actions should follow promises, which means all actions should be defined in the ``.then()`` syntax powered by ``Q``. Please refer to the preScript section for a quick example.
 
 ### metrics
 >_Default: All builtIn metrics_ 
