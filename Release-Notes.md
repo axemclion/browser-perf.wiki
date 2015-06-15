@@ -1,4 +1,12 @@
-1.2.6
+1.3.0
+- Better error messages on the CLI
+- **Metric Name Change** `meanFrameTime` is now called `meanFrameTime_raf`to better reflect its source and avoid confusion from `mean_frame_time` that is calculated using tracing metrics
+- Added more Navigation Timing metrics which are simpler to undertand
+
+1.2.9
+- Added a new set of metrics using Network Resource Timing API
+
+1.2.8
 - CLI metrics now in sorted in order of importance 
 - Re-enabled RuntimePerfMetrics
 - Fixed minor bugs
