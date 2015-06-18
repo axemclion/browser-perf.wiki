@@ -70,26 +70,24 @@ The preScript key in the options object runs a selenium script before the metric
 ```javascript
 {
 	preScript: function(browser) {
-		return function(browser) {
-			return browser.get(cfg.page).then(function() {
-				console.log('Filling in Username');
-				return browser.elementByCssSelector('.UsernameClass')
-			}).then(function(el) {
-				return el.type('Username for site');
-			}).then(function() {
-				console.log('Filling in Password');
-				return browser.elementByCssSelector('.PasswordFieldClass');
-			}).then(function(el) {
-				return el.type(cfg.password.val);
-			}).then(function() {
-				return browser.elementByCssSelector('.SubmitButton');
-			}).then(function(el) {
-				console.log('Clicking submit');
-				return el.click();
-			}).then(function() {
-				return browser.sleep(5000);
-			});
-		}
+		return browser.get(cfg.page).then(function() {
+			console.log('Filling in Username');
+			return browser.elementByCssSelector('.UsernameClass')
+		}).then(function(el) {
+			return el.type('Username for site');
+		}).then(function() {
+			console.log('Filling in Password');
+			return browser.elementByCssSelector('.PasswordFieldClass');
+		}).then(function(el) {
+			return el.type(cfg.password.val);
+		}).then(function() {
+			return browser.elementByCssSelector('.SubmitButton');
+		}).then(function(el) {
+			console.log('Clicking submit');
+			return el.click();
+		}).then(function() {
+			return browser.sleep(5000);
+		});
 	}
 }
 ```
