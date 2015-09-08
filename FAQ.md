@@ -3,6 +3,17 @@
 ### How do I run tests like clicking buttons instead of simply scrolling the page?
 Use the browser-perf [node module](https://github.com/axemclion/browser-perf/wiki/Node-Module---API), and define [custom actions](https://github.com/axemclion/browser-perf/wiki/Node-Module---API#actions). 
 
+### How do I scroll a custom element ? 
+You can use something like the following for scrolling a custom element. Define this in the [actions](https://github.com/axemclion/browser-perf/wiki/Node-Module---API#actions) key. 
+
+```javascript
+    actions : [browserperf.actions.scroll({
+        scrollElement: 'document.getElementsByClassName("myclass")[0]'
+    })]
+```
+
+A full example can be found as a [gist](https://gist.github.com/axemclion/72c8c1cc6b506df62b01). 
+
 ### How can I test a page that requires login?
 You can [use the `prescript` option](https://github.com/axemclion/browser-perf/wiki/Node-Module---API#prescript) to log in and ensure that a cookie is set. When running the test, the cookie will still be used and you will be able to test the page as a logged in user. For example, with the node API, pass the following to the `prescript` option.
 
