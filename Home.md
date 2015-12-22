@@ -6,7 +6,7 @@ Delivering web page content to users as quickly as possible is important. It is 
 
 Most modern web browsers have [tools](http://i.imgur.com/zR2f1.gif) that could help identify the [various things that could slow a web page]( http://calendar.perfplanet.com/2013/the-runtime-performance-checklist/) down. However, rapid release cycles make it hard to do regular performance audits. Tools exist to [automate network performance](https://github.com/addyosmani/psi/) audits. It would be great to have a tool that automate the rendering perf audits too. 
 
-## How can I use if for my website? 
+## How can I use it for my website? 
 Check out [these instructions](https://github.com/axemclion/browser-perf/wiki/Setup-Instructions) to get started. 
 Quick Start: Install using `npm install -g browser-perf`, run selenium and then run `browser-perf http://yoursite.com --verbose` to test on Chrome. 
 * [Command Line](https://github.com/axemclion/browser-perf/wiki/Command-Line-Usage)
