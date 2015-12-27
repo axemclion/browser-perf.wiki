@@ -44,3 +44,12 @@ The steps to debug the issue would be
 2. Can you open a browser using selenium? You can use the [wd](http://npmjs.org/package/wd) module directly to see if selenium works. 
 3. Run browser-perf with a `debug` flag and `verbose` flags. This will leave the browser windows open after the tests and give you extensive logging.
 4. Contact us if you still encounter issues.  
+
+### How to enable debug logs
+Browser-perf uses the [debug](https://www.npmjs.com/package/debug) module for debug logging. To get a stack trace, set the environment variable `DEBUG` to `*` using `export DEBUG=*` (Mac/Linux) or `set DEBUG=*` (Windows). If you then run browser-perf, you would get logs that would be helpful in debugging the actual issue.
+
+### My test results are not consistent
+Here are some tips to ensure that the tests you run result in consistent results
+- Ensure that only one user scenario is run. For example, a simple page scroll will result in more consistent results than a test that runs scrolls on multiple pages, loading one page after another. 
+- Ensure that you disable all metrics that you may not be interested in. 
+ 
