@@ -141,6 +141,8 @@ Please note that custom actions should follow promises, which means all actions 
 >_Default: All builtIn metrics_ 
 
 The different performance [metrics](https://github.com/axemclion/browser-perf/wiki/Architecture#wiki-metrics) that should be collected when the actions are performed. These metrics include details like frame rates, layouts, paints, etc. 
+This can be a comma separated string, or an array of strings specifying the metrics that need to be measured. Permitted values include `ChromeTracingMetrics`, `NetworkResources`, `NetworkTimings`, `RafRenderingStats` and `TimelineMetrics`. These are build in metrics. 
+For example, to measure only metrics related to rendering and ignore metrics related to network, you could set `metrics` to be `['TimelineMetrics', 'ChromeTracingMetrics']`.
 
 #### log
 >_Default: undefined_
