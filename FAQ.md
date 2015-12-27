@@ -48,8 +48,10 @@ The steps to debug the issue would be
 ### How to enable debug logs
 Browser-perf uses the [debug](https://www.npmjs.com/package/debug) module for debug logging. To get a stack trace, set the environment variable `DEBUG` to `*` using `export DEBUG=*` (Mac/Linux) or `set DEBUG=*` (Windows). If you then run browser-perf, you would get logs that would be helpful in debugging the actual issue.
 
-### My test results are not consistent
+### How to get consistent results ?
 Here are some tips to ensure that the tests you run result in consistent results
 - Ensure that only one user scenario is run. For example, a simple page scroll will result in more consistent results than a test that runs scrolls on multiple pages, loading one page after another. 
-- Ensure that you disable all metrics that you may not be interested in. 
+- Ensure that you disable all metrics that you may not be interested in. For example, when using the [Node API](https://github.com/axemclion/browser-perf/wiki/Node-Module---API) to record only rendering metrics and ignore network metrics, use `metrics: ['ChromeTracingMetrics', 'TimelineMetrics']` in the options object of `browser-perf`. This basically prevents any network related scripts from running and skewing the results. 
+- Note that browsers also have a lot of optimizations in the background and this could also result in a slight skew in the metrics. It is recommended to run the test multiple times and compare the results with previous runs. 
+
  
