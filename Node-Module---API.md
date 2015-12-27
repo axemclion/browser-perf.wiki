@@ -144,22 +144,6 @@ The different performance [metrics](https://github.com/axemclion/browser-perf/wi
 This can be a comma separated string, or an array of strings specifying the metrics that need to be measured. Permitted values include `ChromeTracingMetrics`, `NetworkResources`, `NetworkTimings`, `RafRenderingStats` and `TimelineMetrics`. These are build in metrics. 
 For example, to measure only metrics related to rendering and ignore metrics related to network, you could set `metrics` to be `['TimelineMetrics', 'ChromeTracingMetrics']`.
 
-#### log
->_Default: undefined_
-
-Specify custom logging when integrating with your logging system. Specified as function indicating 5 logging levels. External loggers like [bunyan](http://npmjs.org/package/bunyan) can also be used since they expose similar levels. 
-```javascript
-log: {
-error: function(){},
-warn: function(){},
-info: function(){},
-debug: function(){},
-trace: function(){}
-}
-```
-
-Can also be specified as a single function, which will be used for all the levels. Specifying `verbose` flag on command line enables all levels above except trace.  
-
 #### debugBrowser
 > _Default: false_
 A value of true indicates that the browser window is left open after the tests. Useful when you want to inspect what happens during the tests. 
