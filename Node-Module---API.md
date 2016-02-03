@@ -109,11 +109,13 @@ module.exports = function(browser){
 ### actions
 >_Default: `scroll`_
 
+`actions` can also be any of the following strings - `scroll`, `wait`. These are built in actions. 
+
 The [actions](https://github.com/axemclion/browser-perf/wiki/Architecture#wiki-actions) that should be performed on the page when the performance is measured. By default, the page is scrolled to measure for smoothness of the page. Other custom interactions (like clicks, swipes, etc) can also be added using custom scripts. To add a custom action, specify the function in the configuration object, like
 
 ```javascript
 { 
-   // ... other properties
+   // ... other browser-perf config properties
    actions: [require('custom-action.js')(args)],
 }
 ```
@@ -132,7 +134,17 @@ module.exports = function(cfg) {
 ```
 The `browser` object creating from [wd](https://github.com/admc/wd) library adds the ability to perform selenium actions like clicks, execute js, etc.
 
-Actions can also be any of the following strings - `scroll`, `wait`. These are built in actions. 
+Alternatively, a custom script can also be specified inline, without specifying an external file as 
+
+```javascript
+{ 
+   // ... other browser-perf config properties
+   actions: function(browser){
+      return browser.sleep(1000);
+   },
+}
+```
+
 
 Please note that custom actions should follow promises, which means all actions should be defined in the ``.then()`` syntax powered by ``Q``. Please refer to the preScript section for a quick example.
 
