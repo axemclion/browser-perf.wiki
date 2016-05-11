@@ -79,7 +79,7 @@ The preScript key in the options object runs a selenium script before the metric
 			console.log('Filling in Password');
 			return browser.elementByCssSelector('.PasswordFieldClass');
 		}).then(function(el) {
-			return el.type(cfg.password.val);
+			return el.type('password');
 		}).then(function() {
 			return browser.elementByCssSelector('.SubmitButton');
 		}).then(function(el) {
