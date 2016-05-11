@@ -70,7 +70,7 @@ The preScript key in the options object runs a selenium script before the metric
 ```javascript
 {
 	preScript: function(browser) {
-		return browser.get(cfg.page).then(function() {
+		return browser.get('http://example.com').then(function() {
 			console.log('Filling in Username');
 			return browser.elementByCssSelector('.UsernameClass')
 		}).then(function(el) {
