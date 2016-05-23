@@ -39,7 +39,7 @@ Services like Saucelabs or Browserstack also require a username or an access key
 ### browsers
 > _Default: `[{browserName: 'chrome',version: 32}]`_
 
-This can either be a string separated by commas, an array of strings, or an array of objects with the [desired capabilities](http://code.google.com/p/selenium/wiki/DesiredCapabilities). Some examples are 
+This can either be a string separated by commas, an array of strings, or an array of objects with the [desired capabilities](https://github.com/SeleniumHQ/selenium/wiki/DesiredCapabilities). Some examples are 
 
 * `chrome, firefox`
 * `['chrome', 'firefox']`
