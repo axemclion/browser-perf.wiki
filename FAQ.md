@@ -15,11 +15,11 @@ You can use something like the following for scrolling a custom element. Define 
 A full example can be found as a [gist](https://gist.github.com/axemclion/72c8c1cc6b506df62b01). 
 
 ### How can I test a page that requires login?
-You can [use the `prescript` option](https://github.com/axemclion/browser-perf/wiki/Node-Module---API#prescript) to log in and ensure that a cookie is set. When running the test, the cookie will still be used and you will be able to test the page as a logged in user. For example, with the node API, pass the following to the `prescript` option.
+You can [use the `preScript` option](https://github.com/axemclion/browser-perf/wiki/Node-Module---API#prescript) to log in and ensure that a cookie is set. When running the test, the cookie will still be used and you will be able to test the page as a logged in user. For example, with the node API, pass the following to the `preScript` option.
 
 ```javascript
 ... // other config options for browser-perf
-prescript: browserPerf.actions.login({
+preScript: browserPerf.actions.login({
   username: {
     field: 'CSS_for_Username_textbox_in_form',
     value: 'Username_to_be_typed'
