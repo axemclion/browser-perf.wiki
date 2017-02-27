@@ -35,7 +35,7 @@ preScript: browserPerf.actions.login({
 ```
 
 ### Any recommendations on how to store and view this data later? 
-[Perfjankie](http://npmjs.org/package/perfjankie) is a module built on top of browser-perf that saves the results and HTML to display graphs in a CouchDB database. We use it for generating graphs like [this](http://nparashuram.com/perfslides/perfkankie) and [this](http://nparashuram.com/bootstrap-perf). 
+[Perfjankie](http://npmjs.org/package/perfjankie) is a module built on top of browser-perf that saves the results and HTML to display graphs in a CouchDB database. We use it for generating graphs like [this](https://web-perf.github.io/react-perf/). 
 
 ### What if I run into errors/cannot run the tests? 
 The steps to debug the issue would be 
