@@ -3,7 +3,7 @@ Browser perf is used to collect performance metrics from web pages or hybrid (co
 
 ## Main Concepts
 
-###Metrics
+### Metrics
 Browser-perf measures performance metrics. A Metric is a quantifiable number that can be used to get an idea of how well the website or a hybrid app is performing. Examples of metrics include 
 * mean time for each frame when Scrolling
 * average area that is redrawn on the screen
@@ -14,7 +14,7 @@ These metrics are actionable and much more useful that raw data like individual 
 ### Probes
 Probes are data points collected from browser when an action is performed. The raw data from the probe is converted to Metrics. These are events collected from various sources like Chrome Timeline graph, `about:tracing`, `xperf` or frequency of events like request animation frame. 
 
-###Actions 
+### Actions 
 Interactions like scroll, clicks, etc. are performed on the page. These actions are defined using the Selenium Web driver [wd](https://github.com/admc/wd) module. The actions can be simple things like clicking on buttons, scrolling down the page, or can be complex tasks like a merchant checkout workflow. 
 
 ## Control Flow
